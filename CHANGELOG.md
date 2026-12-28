@@ -1,5 +1,12 @@
 # Changelog
 
+## 2.0.1
+
+No functional changes. First 2.x release in the TYPO3 Extension Repository (TER).
+
+- Require `typo3/cms-extbase` and `typo3/cms-fluid`, which were used but not declared.
+- CI: version tags are published to TER automatically once all other jobs succeeded.
+
 ## 2.0.0
 
 Major because of the breaking changes below, several of which alter how an existing
